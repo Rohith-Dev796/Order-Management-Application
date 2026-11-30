@@ -22,6 +22,6 @@ The system enforces a structured 12-step order workflow with built-in exception 
 5.	Billing & Closure: Triggers invoicing upon shipment (INVOICED), records full or partial receipts (PARTIALLY_PAID / PAID), and closes the order (CLOSED) once all items are shipped and paid. (Cancellations are restricted to pre-shipment stages; post-shipment cancellations require a separate return workflow.) 
 
 **Technical Architecture (Oracle APEX)**
-•	Presentation Layer: Built with Oracle APEX's responsive UI components, interactive forms, approval worklists, and real-time analytics dashboards.
-•	Database Layer: Backed by a normalized Oracle relational schema featuring core transactional tables such as OM_ORDER_HEADERS, OM_ORDER_LINES, INV_ONHAND, INV_RESERVATIONS, CREDIT_HOLDS, OM_APPROVALS, WMS_PICKS, SHIPMENTS, AR_INVOICES, and AR_RECEIPTS.
-•	External Integration: Connects via REST/SOAP APIs to external ERP and financial systems (General Ledger, Accounts Payable/Receivable, and external pricing/logistics providers). 
+1. Presentation Layer: Built with Oracle APEX's responsive UI components, interactive forms, approval worklists, and real-time analytics dashboards.
+2. Database Layer: Backed by a normalized Oracle relational schema featuring core transactional tables such as OM_ORDER_HEADERS, OM_ORDER_LINES, INV_ONHAND, INV_RESERVATIONS, CREDIT_HOLDS, OM_APPROVALS, WMS_PICKS, SHIPMENTS, AR_INVOICES, and AR_RECEIPTS.
+3. External Integration: Connects via REST/SOAP APIs to external ERP and financial systems (General Ledger, Accounts Payable/Receivable, and external pricing/logistics providers). 
