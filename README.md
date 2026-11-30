@@ -5,13 +5,13 @@ This Order Management Application is an enterprise-grade, end-to-end order-to-ca
 
 **Core Modules & Navigation**
 The application is organized into functional modules accessible via the top navigation bar:
-•	Organizations: Manages business units, customers, and organizational hierarchies.
-•	Order Management: Handles order creation, validation, pricing/tax calculations, and status tracking.
-•	Inventory: Tracks real-time stock levels (INV_ONHAND) and allocates stock to active orders (INV_RESERVATIONS).
-•	Warehouse & Shipping: Orchestrates fulfilment steps including pick release, picking, packing, and shipping, alongside third-party logistics integrations (DHL, FedEx, UPS, Maersk).
-•	Invoice & Receipt (Accounts Receivable): Automates invoice generation upon shipment confirmation, tracks payment collections, and manages customer balances.
-•	Approvals: Enforces multi-level approval workflows (Order Creator, Manager, Finance, Sales Director) when orders exceed defined thresholds or credit limits.
-•	Configurations & Review: Supports system rules, pricing/tax engines, and analytical dashboards (Order, Inventory, Shipment, and financial dashboards). 
+1. Organizations: Manages business units, customers, and organizational hierarchies.
+2. Order Management: Handles order creation, validation, pricing/tax calculations, and status tracking.
+3. Inventory: Tracks real-time stock levels (INV_ONHAND) and allocates stock to active orders (INV_RESERVATIONS).
+4. Warehouse & Shipping: Orchestrates fulfilment steps including pick release, picking, packing, and shipping, alongside third-party logistics integrations (DHL, FedEx, UPS, Maersk).
+5. Invoice & Receipt (Accounts Receivable): Automates invoice generation upon shipment confirmation, tracks payment collections, and manages customer balances.
+6. Approvals: Enforces multi-level approval workflows (Order Creator, Manager, Finance, Sales Director) when orders exceed defined thresholds or credit limits.
+7. Configurations & Review: Supports system rules, pricing/tax engines, and analytical dashboards (Order, Inventory, Shipment, and financial dashboards). 
 
 **End-to-End Business Process**
 The system enforces a structured 12-step order workflow with built-in exception handling:
